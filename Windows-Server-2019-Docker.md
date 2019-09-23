@@ -11,7 +11,7 @@
 # Install Windows Updates
 ![](images/20190923/2.png)
 
-#Install Docker on Window Server 2019#
+# Install Docker on Window Server 2019
 
 `Install-Module -Name DockerMsftProvider -Repository PSGallery -Force`
 
