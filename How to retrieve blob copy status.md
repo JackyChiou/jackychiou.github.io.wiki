@@ -100,3 +100,8 @@ PS Azure:\> az storage blob show --container-name dest1 --account-key "YourAccou
   "snapshot": null
 }
 '''
+
+For more information:
+https://github.com/Azure/azure-cli/issues/1787
+
+HTH. Jacky 2019-10-3
