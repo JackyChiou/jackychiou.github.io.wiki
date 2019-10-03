@@ -17,6 +17,7 @@ nic_name_list: vhd1_atm1_nic_0,vhd1_atm1_nic_1
 diskname_list: vhd1_atm1_disk_0,vhd1_atm1_disk_1
  
 # My JSON content:
+```json
 {
     "$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
     "contentVersion": "1.0.0.0",
@@ -132,7 +133,7 @@ diskname_list: vhd1_atm1_disk_0,vhd1_atm1_disk_1
     "outputs": {
     }
 }
- 
+```
 # Result:
 DeploymentName          : azuredeploy
 ResourceGroupName       : jackywinupdate1rg
