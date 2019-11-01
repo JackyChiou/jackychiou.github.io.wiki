@@ -1,4 +1,5 @@
 # My command:
+```PowerShell
 PS C:\temp> New-AzResourceGroupDeployment -ResourceGroupName "jackywinupdate1rg" -TemplateFile "C:\Users\jchiou\Downloads\azuredeploy.json"              
 cmdlet New-AzResourceGroupDeployment at command pipeline position 1
 Supply values for the following parameters:
@@ -15,7 +16,7 @@ ip_list: 192.168.9.231,192.168.9.232
 VM_name_list: vhd1_atm1_vm_0,vhd1_atm1_vm_1
 nic_name_list: vhd1_atm1_nic_0,vhd1_atm1_nic_1
 diskname_list: vhd1_atm1_disk_0,vhd1_atm1_disk_1
- 
+``` 
 # My JSON content:
 ```json
 {
@@ -134,6 +135,7 @@ diskname_list: vhd1_atm1_disk_0,vhd1_atm1_disk_1
     }
 }
 ```
+```PowerShell
 # Result:
 DeploymentName          : azuredeploy
 ResourceGroupName       : jackywinupdate1rg
@@ -158,3 +160,4 @@ Parameters              :
                           nic_name_list         String                     vhd1_atm1_nic_0,vhd1_atm1_nic_1
                           diskname_list         String                     vhd1_atm1_disk_0,vhd1_atm1_disk_1
  
+```
