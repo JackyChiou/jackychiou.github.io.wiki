@@ -1,1 +1,0 @@
-*[Azure ARM Create MultipleVM](Azure/Azure-ARM-Create-MultipleVM.md)
