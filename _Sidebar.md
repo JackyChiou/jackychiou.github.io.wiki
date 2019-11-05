@@ -6,6 +6,7 @@
 * [[Inside-the-Azure-App-Service-Architecture]]
 * [[Restart a specific instance of Azure Web App]]
 * [[Service Fabric Rest API to change Service Instance Count]]
+* [[Zip deployment for Azure Functions]]
 
 **.NET**
 * [[.NET Conf 2019]]
