@@ -7,6 +7,7 @@
 * [[Restart a specific instance of Azure Web App]]
 * [[Service Fabric Rest API to change Service Instance Count]]
 * [[Zip deployment for Azure Functions]]
+* [Secure your Custom Domains at no cost with App Service Managed Certificates (preview)](https://azure.microsoft.com/en-us/updates/secure-your-custom-domains-at-no-cost-with-app-service-managed-certificates-preview/)
 
 **.NET**
 * [[.NET Conf 2019]]
