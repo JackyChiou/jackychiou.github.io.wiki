@@ -3,16 +3,18 @@ Scenario: How to scale out web app base on custom metrics. For example: request,
 Currently, Web App Linux only CPU and memory are available. 
 
 Here is the end to end steps/screenshots:
-// Step1. How to: Use the portal to create an Azure AD application and service principal that can access resources
-//      https://docs.microsoft.com/en-us/azure/active-directory/develop/howto-create-service-principal-portal
- 
-Step 1. Use the portal to create an Azure AD application and service principal that can access resources
-	1. Click “App registration”
+
+**Step 1. Use the portal to create an Azure AD application and service principal that can access resources
+
+1. Click “App registration”
        ![](images/20191118/1RegApp/1.png)
+
 	2. “New registration”
 	   ![](images/20191118/1RegApp/2.png)
+
 	3. Enter a Name and click Register
 	   ![](images/20191118/1RegApp/3.png)
+
 	4. In Overview page, you can find the Application Id and Tenant Id.
        ![](images/20191118/1RegApp/41.jpg)
 
@@ -23,14 +25,12 @@ Step 1. Use the portal to create an Azure AD application and service principal t
 	 	
 	6. Copy the client secret in Azure Portal
 	   ![](images/20191118/1RegApp/7.png)
+
+	For more information: https://docs.microsoft.com/en-us/azure/active-directory/develop/howto-create-service-principal-portal	 
 	 
-	 
-// Step2. How to: Add app roles in your application and receive them in the token
-//      https://docs.microsoft.com/en-us/azure/active-directory/develop/howto-add-app-roles-in-azure-ad-apps
-// For security concerns, I only give the resource group => contributor 
-//                          and the service plan read permission
  
-Step 2. Add app roles in your application and receive them in the token
+**Step 2. Add app roles in your application and receive them in the token
+
 	1. Go to your resource group and “Access Control” and “Add a role assignment”
 	   ![](images/20191118/1RegApp/8.png)
 
@@ -62,13 +62,17 @@ Step 2. Add app roles in your application and receive them in the token
 
 	10. Verify it in Azure Portal
 		![](images/20191118/1RegApp/19.png)
-		 
-// Step 3. Setup an alert to change capacity
+
+	For more information: https://docs.microsoft.com/en-us/azure/active-directory/develop/howto-add-app-roles-in-azure-ad-apps
+
  
-    1. Create an alert and choose a custom metric
+**Step 3. Setup an alert to change capacity
+
+1. Create an alert and choose a custom metric
 		![](images/20191118/1RegApp/21.png)
 
 	2. Create a action group and action type “Webhook”, the function URI is from step2.8
+   
 		![](images/20191118/1RegApp/22.png)
 
 	3. Save alert
