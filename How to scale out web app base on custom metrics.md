@@ -44,7 +44,7 @@ Step 2. Add app roles in your application and receive them in the token
 		![](images/20191118/1RegApp/12.png)
 		 
 	5. Publish your function app.
-		![](images/20191118/1RegApp/13.png)
+		![](images/20191118/1RegApp/131.jpg)
 
 	6. Test Your Function App in Azure Portal
 		![](images/20191118/1RegApp/14.png)
@@ -75,14 +75,16 @@ Step 2. Add app roles in your application and receive them in the token
 		![](images/20191118/1RegApp/23.png)
 
     4. Simulate a User Load and verify the Instance Count:
-		![](images/20191118/1RegApp/24.png)
+		![](images/20191118/1RegApp/241.jpg)
 		 
 		![](images/20191118/1RegApp/25.png)
 		 
-		![](images/20191118/1RegApp/26.png)
+		![](images/20191118/1RegApp/261.jpg)
+
+		![](images/20191118/1RegApp/271.jpg)
 		 
- 
-Not only Webhook but also Function App is working.
+	5. Instance Count changed to 5
+		![](images/20191118/1RegApp/28.png)
 
                 
 ```C# 
