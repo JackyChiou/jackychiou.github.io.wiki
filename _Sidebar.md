@@ -1,4 +1,5 @@
 **Azure**
+* [[How to scale out web app base on custom metrics]]
 * [[How to deploy WAR file to Web App]]
 * [[Azure-ARM-Create-MultipleVM]]
 * [[Azure-Web-App-8-月份更新後,-ASP.NET-Core-的網站所有的-Request-會轉到-HTTPS]]
