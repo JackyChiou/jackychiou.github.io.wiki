@@ -67,10 +67,10 @@ public static async Task<IActionResult> Run(HttpRequest req, ILogger log)
                 // For security concerns, I only give the resource group => contributor 
                 //                          and the service plan read permission
  
-                var subscriptionId = "7cfb02bc-651c-4d80-b0b0-a239cc23b2be";
-                var appId = "e6f6d231-a7d2-4b48-bdb5-119d7ea1f013";
+                var subscriptionId = "Your Subscription Id";
+                var appId = "e6f6d231-Your-App-Id";
                 var secretKey = "2z]pj0vy2JRapjo:R@TJSoW1AmOCC=o8";
-                var tenantId = "72f988bf-86f1-41af-91ab-2d7cd011db47";
+                var tenantId = "72f988bf-Your Tenant-id";
                 var resourceGroup = "jackywebl1rg";
                 var servicePlanName = "ASP-jackywebl1rg-81ee";
  
