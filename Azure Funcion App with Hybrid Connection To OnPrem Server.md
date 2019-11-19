@@ -20,6 +20,7 @@ Simulate Function App -> HTTPClient request -> Hybrid Connection Manager -> OnPr
 
 8. Execute request -> OnPremIIS (Thread sleep 50 seconds) -> get response
     Function log
+        ```
         2019-11-07T02:46:21.684 [Information] Executing 'Function1' (Reason='This function was programmatically called via the host APIs.', Id=efdfa4cb-446d-4102-b7ce-3d3eea05b04c)
         2019-11-07T02:46:21.806 [Information] C# HTTP trigger function processed a request.
         2019-11-07T02:46:22.289 [Information] Start client.SendAsync
@@ -27,22 +28,25 @@ Simulate Function App -> HTTPClient request -> Hybrid Connection Manager -> OnPr
         2019-11-07T02:47:12.849 [Information] 200
         2019-11-07T02:47:12.849 [Information] "50 seconds, you can see it."
         2019-11-07T02:47:12.903 [Information] Executed 'Function1' (Succeeded, Id=efdfa4cb-446d-4102-b7ce-3d3eea05b04c)
+        ```
     HTTP 200 with Output:
+        ```
         {"Timestamp":"2:46:22 AM","FileName":"YourFileName: 3","FileSize":"ProvideFileSize","ReturnCode":"0","ReturnMessage":null}
-
+        ```
 9.  Execute request -> OnPremIIS (Thread sleep 150 seconds) -> get exception
     Function Log:
+        ```
         2019-11-07T02:31:43.647 [Information] Executed 'Function1' (Succeeded, Id=61383988-8e65-4cf8-9995-3cd718ed289e)
         2019-11-07T02:32:50  No new trace in the past 1 min(s).
         2019-11-07T02:32:50.030 [Information] One or more errors occurred. (A task was canceled.)
         2019-11-07T02:32:50.035 [Information] A task was canceled.
         2019-11-07T02:32:50.035 [Information] [null]
         2019-11-07T02:32:50.036 [Information] Executed 'Function1' (Succeeded, Id=3961b106-3f59-4909-90d3-4d16a1f7bb53)
+        ```
     HTTP 200 with Output:
+        ```
         {"Timestamp":"2:31:10 AM","FileName":"YourFileName: 1","FileSize":"ProvideFileSize","ReturnCode":"9","ReturnMessage":"Type: System.AggregateException, Msg: One or more errors occurred. (A task was canceled.)"}
-
-
-
+        ```
 10. Reviewed Exception in Application Insights
     ![](images/20191119/4.png)
 

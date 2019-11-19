@@ -1,4 +1,5 @@
 **Azure**
+* [[Azure Funcion App with Hybrid Connection To OnPrem Server]]
 * [[Azure Web App Linux install tcpping]]
 * [[How to create a function app in Azure Portal without VS]]
 * [[How to scale out web app base on custom metrics]]
