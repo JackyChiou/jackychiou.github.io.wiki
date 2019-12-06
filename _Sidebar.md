@@ -16,6 +16,7 @@
 
 **.NET**
 * [[.NET Conf 2019]]
+* [[Newtonsoft.Json (Json.NET) is removed from ASP.NET Core 3.0 shared framework]]
 
 **Windows Server**
 * [[Windows-Server-2019-Docker]]
