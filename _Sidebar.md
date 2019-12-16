@@ -1,4 +1,5 @@
 **Azure**
+* [[How to Test VM network latency]]
 * [[Azure Funcion App with Hybrid Connection To OnPrem Server]]
 * [[Azure Web App Linux install tcpping]]
 * [[How to create a function app in Azure Portal without VS]]
