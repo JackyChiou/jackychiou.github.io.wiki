@@ -7,15 +7,15 @@ Run the following command to check if any port is blocked on the firewall. Depen
 ``` PowerShell
 tnc jackysb1.servicebus.windows.net -port 5671
 ```
-![](images/20200117/1.png) 
+![](images/20200117/01.png) 
 
-![](images/20200117/2.png) 
+![](images/20200117/02.png) 
 
 When there are intermittent connectivity issues, run the following command to check if there are any dropped packets. This command will try to establish 25 different TCP connections every 1 second with the service then you can check how many succeeded/failed and also see TCP connection latency. 
 ``` PowerShell
 .\psping.exe -n 25 -i 1 -q jackysb1.servicebus.windows.net:5671 -nobanner     
 ```
-![](images/20200117/3.png) 
+![](images/20200117/03.png) 
 
 For more information:
 https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-exceptions#connectivity-certificate-or-timeout-issues
