@@ -7,6 +7,7 @@ Run the following command to check if any port is blocked on the firewall. Depen
 ``` PowerShell
 tnc jackysb1.servicebus.windows.net -port 5671
 ```
+
 ![](images/20200117/01.png) 
 
 ![](images/20200117/02.png) 
@@ -15,6 +16,7 @@ When there are intermittent connectivity issues, run the following command to ch
 ``` PowerShell
 .\psping.exe -n 25 -i 1 -q jackysb1.servicebus.windows.net:5671 -nobanner     
 ```
+
 ![](images/20200117/03.png) 
 
 For more information:
