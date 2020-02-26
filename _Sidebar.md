@@ -1,4 +1,5 @@
 **Azure**
+* [[How to integrate application insight with API Management Service via ARM template?]]
 * [[Troubleshooting connectivity issues for Service Bus]]
 * [[Azure Resource Manager Service tag for NSG]]
 * [[How to Test VM network latency]]
