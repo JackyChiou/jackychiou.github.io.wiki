@@ -1,4 +1,5 @@
 **Azure**
+* [[Use-Custom-PowerShell-modules-in-Azure-Functions]]
 * [[How to config a CA certificate with API management via PowerShell]]
 * [[How to integrate application insight with API Management Service via ARM template?]]
 * [[Troubleshooting connectivity issues for Service Bus]]
