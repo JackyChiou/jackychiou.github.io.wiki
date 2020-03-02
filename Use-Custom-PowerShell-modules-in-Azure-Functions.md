@@ -26,9 +26,9 @@ mkdir ./Modules;
 save-module [module-name] -path ./Modules
 ```
  
-![1](images/20200302/1.png)
+![1](images/20200302/1.PNG)
 
-![2](images/20200302/2.png)
+![2](images/20200302/2.PNG)
 
 
  HTH. By Jacky 2020-3-2
