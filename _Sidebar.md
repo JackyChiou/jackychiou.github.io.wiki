@@ -1,4 +1,5 @@
 **Azure**
+* [[How to install sqlcmd in Azure Function App (Linux)]]
 * [[Use-Custom-PowerShell-modules-in-Azure-Functions]]
 * [[How to config a CA certificate with API management via PowerShell]]
 * [[How to integrate application insight with API Management Service via ARM template]]
