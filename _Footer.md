@@ -1,6 +1,3 @@
-## 點選右邊的 Wiki Page 連結.
-### 在我的 Wiki 的圖片及資料歡迎自由使用, 若要商業用途, 請先告知我, 謝謝
-
 **Azure Web/Function App**
 * [[Azure Function deletes files older than 30 days]]
 * [[How to install sqlcmd in Azure Function App (Linux)]]
@@ -49,3 +46,5 @@
 **Windows Server**
 * [[Windows-Server-2019-Docker]]
 * [[Windows-Server-2019-Install-IIS]]
+
+Enjoy. Jacky
