@@ -1,27 +1,39 @@
-**Azure**
+**Azure Web/Function App**
 * [[Azure Function deletes files older than 30 days]]
 * [[How to install sqlcmd in Azure Function App (Linux)]]
 * [[Use-Custom-PowerShell-modules-in-Azure-Functions]]
-* [[How to config a CA certificate with API management via PowerShell]]
-* [[How to integrate application insight with API Management Service via ARM template]]
-* [[Troubleshooting connectivity issues for Service Bus]]
-* [[Azure Resource Manager Service tag for NSG]]
-* [[How to Test VM network latency]]
 * [[Azure Funcion App with Hybrid Connection To OnPrem Server]]
 * [[Azure Web App Linux install tcpping]]
 * [[How to create a function app in Azure Portal without VS]]
 * [[How to scale out web app base on custom metrics]]
 * [[How to deploy WAR file to Web App]]
-* [[Azure-ARM-Create-MultipleVM]]
-* [[Azure-Web-App-8-月份更新後,-ASP.NET-Core-的網站所有的-Request-會轉到-HTTPS]]
-* [[Config Raspberry Pi 4 Camera v2]]
-* [[How to retrieve blob copy status]]
 * [[Inside-the-Azure-App-Service-Architecture]]
 * [[Restart a specific instance of Azure Web App]]
-* [[Service Fabric Rest API to change Service Instance Count]]
 * [[Zip deployment for Azure Functions]]
 * [Secure your Custom Domains at no cost with App Service Managed Certificates (preview)](https://azure.microsoft.com/en-us/updates/secure-your-custom-domains-at-no-cost-with-app-service-managed-certificates-preview/)
+* [[Azure-Web-App-8-月份更新後,-ASP.NET-Core-的網站所有的-Request-會轉到-HTTPS]]
+
+**Azure APIM**
+* [[How to config a CA certificate with API management via PowerShell]]
+* [[How to integrate application insight with API Management Service via ARM template]]
+
+**Azure Service Bus**
+* [[Troubleshooting connectivity issues for Service Bus]]
+
+**Azure VM/ARM**
+* [[Azure Resource Manager Service tag for NSG]]
+* [[How to Test VM network latency]]
+* [[Azure-ARM-Create-MultipleVM]]
+
+**Azure Storage**
+* [[How to retrieve blob copy status]]
+
+**Azure Service Fabric**
+* [[Service Fabric Rest API to change Service Instance Count]]
+
+**Azure Others**
 * [Others](https://github.com/JackyChiou/jackychiou.github.io/issues)
+* [[Config Raspberry Pi 4 Camera v2]]
 
 **.NET**
 * [[.NET Conf 2019]]
