@@ -1,4 +1,5 @@
 **Azure**
+* [[Azure Function deletes files older than 30 days]]
 * [[How to install sqlcmd in Azure Function App (Linux)]]
 * [[Use-Custom-PowerShell-modules-in-Azure-Functions]]
 * [[How to config a CA certificate with API management via PowerShell]]
