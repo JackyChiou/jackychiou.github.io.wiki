@@ -1,5 +1,7 @@
 Azure Function deletes files older than 30 days.
 
+Why need it? https://feedback.azure.com/forums/169385-web-apps/suggestions/39782458-web-app-application-logging-blob-retention
+
 Sample Code:
 ```C#
 using System;
