@@ -38,6 +38,7 @@
 **.NET**
 * [[.NET Conf 2019]]
 * [[Newtonsoft.Json (Json.NET) is removed from ASP.NET Core 3.0 shared framework]]
+* [202020414 A guide to remote development with Live Share](https://devblogs.microsoft.com/visualstudio/for-all-things-remote-development/)
 
 **C#**
 * [[C# 7.1 Async main]]
