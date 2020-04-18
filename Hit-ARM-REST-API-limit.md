@@ -10,8 +10,11 @@ These limits are scoped to the security principal (user or application) making t
 **Suggestions:**
 =========================
 1.Increase query interval. 
+
 2.Using different security principal (user or application) making the requests. If Grafana can support it.
+
   i.https://docs.microsoft.com/en-us/azure/active-directory/develop/app-objects-and-service-principals
+
   ii.https://docs.microsoft.com/en-us/powershell/azure/create-azure-service-principal-azureps?view=azps-3.7.0
 
 More Information: https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/request-limits-and-throttling 
