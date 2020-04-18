@@ -11,7 +11,7 @@ These limits are scoped to the security principal (user or application) making t
 =========================
 1.Increase query interval. 
 
-2.Using different security principal (user or application) making the requests. If Grafana can support it.
+2.Using different security principal (user or application) making the requests. If your application can support it.
 
   i.https://docs.microsoft.com/en-us/azure/active-directory/develop/app-objects-and-service-principals
 
