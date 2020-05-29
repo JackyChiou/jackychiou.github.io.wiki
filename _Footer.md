@@ -28,6 +28,7 @@
 
 **Azure Storage**
 * [[How to retrieve blob copy status]]
+* [[How to get Azure Storage Blob Size?]]
 
 **Azure Service Fabric**
 * [[Service Fabric Rest API to change Service Instance Count]]
