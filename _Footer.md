@@ -37,6 +37,7 @@
 **Azure Others**
 * [Others](https://github.com/JackyChiou/jackychiou.github.io/issues)
 * [[Config Raspberry Pi 4 Camera v2]]
+* [[Supported list of negotiable ciphers on our service endpoints in Microsoft Azure.]]
 
 **.NET**
 * [[.NET Conf 2019]]
