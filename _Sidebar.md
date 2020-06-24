@@ -34,6 +34,9 @@
 **Azure Service Fabric**
 * [[Service Fabric Rest API to change Service Instance Count]]
 
+**Azure Redis Cache**
+* [[Using Redis Cache for Session State]]
+
 **Azure Others**
 * [Others](https://github.com/JackyChiou/jackychiou.github.io/issues)
 * [[Config Raspberry Pi 4 Camera v2]]
