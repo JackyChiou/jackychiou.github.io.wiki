@@ -28,7 +28,7 @@
 
 **Azure Storage**
 * [[How to retrieve blob copy status]]
-* [[How to get Azure Storage Blob Size?]]
+* [[How to get Azure Storage Blob Size.]]
 * [[REST API to manage and find data with Blob Index for Azure Storage. (Preview)]]
 
 **Azure Service Fabric**
